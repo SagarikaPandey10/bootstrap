@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thriftstore</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" 
+     integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+     <style>
+        header{ 
+        background: #222;
+        color: #ffffff;
+        padding: 1rem 2rem; 
+        text-align: center; }
+
+        body { 
+        font-family: Arial, sans-serif; 
+        margin: 0; padding: 0; line-height: 1.6; 
+        background: #f9f9f9; 
+        color: #333; }
+
+        footer { 
+        background: #222; 
+        color: #fff; 
+        text-align: center; 
+        padding: 1rem; }
+
+        body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        }
+
+    .product-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    
+    .product-card {
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      background: #fff;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      margin: 10px 0;
+    }
+
+    .product-card p {
+      color: #666;
+      font-size: 14px;
+      padding: 0 10px 10px;
+    }
+     </style>
+</head>
+<body>
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="/assets/dress4.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/assets/hoodie2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="/assets/banner3.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<header>
+    <h1>Welcome to <span class="highlight">THRIFT GODDESS</span></h1>
+    <p>Discover Hidden Treasures at Unbeatable Prices!</p>
+  </header>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <a href="https://drive.google.com/drive/folders/1MGq9fCJBklo-1fdZG3G7wmJ6CV_1lv1M" target="_blank">
+    <img src="/assets/thriftlogo2.jpg" height="70px" alt="">
+  </a>
+ <a class="nav-link active" aria-current="page" href="#">Home</a>
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand" href="#" style="text-align: left;"></a>
+    <div class="collapse navbar-collapse flex-grow-0" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categories
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">View All</a></li>
+            <li><a class="dropdown-item" href="Top.html">Top</a></li>
+            <li><a class="dropdown-item" href="#">Bottom</a></li>
+            <li><a class="dropdown-item" href="#">Dresses</a></li>
+            <li><a class="dropdown-item" href="#">Lounge</a></li>
+          </ul>
+        </li> 
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="product-gallery">
+    <div class="product-card">
+      <img class="product-img " src="/assets/banner2.png" alt="Product 1">
+      <h3>Blazer</h3>
+      <p>Rs. 399</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/blueimg.webp" alt="Product 2">
+      <h3>Denim jumpsuit</h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/banner3.png" alt="Product 3">
+      <h3>Black Formal Blazer </h3>
+      <p>Rs. 299</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/MAROON.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+     <div class="product-card">
+      <img class="product-img " src="/assets/dress1.webp" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+     <div class="product-card">
+      <img class="product-img " src="/assets/dress2.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+     <div class="product-card">
+      <img class="product-img " src="/assets/dress3.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+     <div class="product-card">
+      <img class="product-img " src="/assets/dress4.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+     <div class="product-card">
+      <img class="product-img " src="/assets/dress5.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/dress6.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/hoodie1.webp" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/hoodie2.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/hoodie3.jpg" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+    <div class="product-card">
+      <img class="product-img " src="/assets/top1.webp" alt="Product 4" height="50px">
+      <h3>Maroon Dress </h3>
+      <p>Rs. 499</p>
+    </div>
+  </div>
+
+
+
+
+
+
+
+<footer>
+    <p>&copy; 2025 THRIFT GODDESS. All rights reserved.</p>
+    <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Visit Us:</strong> Mowa Raipur</p>
+    <p><strong>Phone:</strong>Contact Number</p>
+    <p><strong>Email:</strong>Email</p>
+    <p><strong>Instagram:</strong> @yourhandle</p>
+  </section>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>  
+</body>
+</html>
